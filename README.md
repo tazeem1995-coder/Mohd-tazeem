@@ -1,2 +1,0 @@
-# Mohd-tazeem
-My portfolio 
